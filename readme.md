@@ -85,8 +85,7 @@ PRs and feature requests are welcome! Open an [issue](https://github.com/Bas3lin
 
 ## License
 
-[MIT]
-
+[MIT](LICENSE)
 ---
 
 ## Disclaimer
