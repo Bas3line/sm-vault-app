@@ -18,7 +18,7 @@
 - **Audit log for all actions**
 - **Dark mode UI**
 - **Statistical and quick access panels**
-- **CLI Version at [REPO](https://github.com/Bas3line/cli-secret-manager)**
+- **CLI Version at [REPO](https://github.com/Bas3line/sm-cli)**
 ---
 
 ## Installation
